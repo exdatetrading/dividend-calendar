@@ -151,7 +151,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "III.L",
@@ -173,7 +173,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "LMT",
@@ -184,7 +184,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "NKE",
@@ -195,7 +195,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "GS",
@@ -206,7 +206,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "NVDA",
@@ -217,7 +217,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "IAG.L",
@@ -239,7 +239,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "GM",
@@ -250,7 +250,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "PEP",
@@ -261,7 +261,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "PYPL",
@@ -272,7 +272,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "GOOGL",
@@ -283,7 +283,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "WMT",
@@ -294,7 +294,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "DIS",
@@ -305,7 +305,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "TTE.PA",
@@ -316,7 +316,7 @@
     "source": "https://eodhd.com/api/div/TTE.PA",
     "provider": "EODHD",
     "sourceUrl": "https://eodhd.com/financial-apis/",
-    "lastSeen": "2026-11-20"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "CSCO",
@@ -327,7 +327,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "ABBV",
@@ -338,7 +338,7 @@
     "source": "https://financialmodelingprep.com/stable/dividends-calendar",
     "provider": "FMP",
     "sourceUrl": "https://financialmodelingprep.com/stable/dividends-calendar",
-    "lastSeen": "2026-11-22"
+    "lastSeen": "2026-11-23"
   },
   {
     "ticker": "TTE.PA",
@@ -349,6 +349,6 @@
     "source": "https://eodhd.com/api/div/TTE.PA",
     "provider": "EODHD",
     "sourceUrl": "https://eodhd.com/financial-apis/",
-    "lastSeen": "2026-11-20"
+    "lastSeen": "2026-11-23"
   }
 ]
