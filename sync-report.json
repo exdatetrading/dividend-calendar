@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-24",
-  "api_events": 37,
+  "date": "2026-11-25",
+  "api_events": 38,
   "matched_events": 15,
-  "added": 0,
-  "enriched": 15,
-  "total_stored": 32,
+  "added": 1,
+  "enriched": 14,
+  "total_stored": 33,
   "note": "Additional events stored separately. Legacy data.json unchanged. USD assumed for US listings; verify issuer and dividend units."
 }
